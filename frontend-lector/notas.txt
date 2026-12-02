@@ -1,0 +1,2 @@
+be sure that assets/pdf.worker.js' exists (in dist)
+you have to copy

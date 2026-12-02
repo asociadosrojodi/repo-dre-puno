@@ -1,0 +1,11 @@
+name: Google español
+lang: es-ES
+voiceURI: Google español
+default: false
+voiceURI: Google español
+
+name: Google español de Estados Unidos
+lang: es-US
+voiceURI: Google español de Estados Unidos
+default: false
+voiceURI: Google español de Estados Unidos

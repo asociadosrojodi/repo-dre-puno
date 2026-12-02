@@ -1,0 +1,12 @@
+1. Servicios de toast y modal
+	A. implementar toast
+	B. implementar modal
+	C. implementar en pantalla de settings
+2. Actualizar pantalla de login (biblioteca)
+3. Crear pantalla de perfil (biblioteca)
+4. Migrar servicios de toast y modal
+5. Migrar componentes restantes de chat a biblioteca
+
+
+toastOpen
+modalOkCancel(): bool

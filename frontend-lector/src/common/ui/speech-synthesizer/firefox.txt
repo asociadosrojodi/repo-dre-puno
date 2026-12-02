@@ -1,0 +1,11 @@
+name: Spanish (Spain)
+lang: es
+voiceURI: urn:moz-tts:speechd:Spanish%20(Spain)?es
+default: false
+voiceURI: urn:moz-tts:speechd:Spanish%20(Spain)?es debugger eval code:5:17
+
+name: Spanish (Latin America)
+lang: es
+voiceURI: urn:moz-tts:speechd:Spanish%20(Latin%20America)?es
+default: false
+voiceURI: urn:moz-tts:speechd:Spanish%20(Latin%20America)?es

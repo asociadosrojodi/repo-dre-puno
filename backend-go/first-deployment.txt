@@ -1,0 +1,63 @@
+DEPLOYMENT
+
+________________________________________________________________________________
+WORKSPACE
+root@biblioteca-latina:/var/www/biblioteca# git clone https://gitlab.com/rojodi/storage-backend.git
+
+________________________________________________________________________________
+INSTALL GO
+curl -OL https://golang.org/dl/go1.20.5.linux-amd64.tar.gz
+
+# https://go.dev/doc/install
+rm -rf /usr/local/go && tar -C /usr/local -xzf go1.20.5.linux-amd64.tar.gz
+
+# https://www.digitalocean.com/community/tutorials/how-to-install-go-on-ubuntu-20-04
+nano ~/.profile
+...
+export PATH=$PATH:/usr/local/go/bin
+...
+source ~/.profile
+go version
+
+________________________________________________________________________________
+BUILD
+
+go build -o ./tmp/main.go ./cmd
+nano /etc/systemd/system/latin_library_storage.service
+...
+[Unit]
+Description=Latin Library backend that serves pdf downloads
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/var/www/biblioteca/storage-backend
+ExecStart=/var/www/biblioteca/storage-backend/tmp/main.go
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+...
+# Start
+systemctl start latin_library_storage
+# Verify
+journalctl -u latin_library_storage
+lsof -i -P -n | grep LISTEN
+# Automatic start
+systemctl enable latin_library_storage
+
+________________________________________________________________________________
+TEST
+
+GET http://198.211.101.204:8080/books/2782?isAssigned=1
+Origin https://andheuris.bibliotecalatina.com
+Authentication Bearer ...
+
+________________________________________________________________________________
+UNINSTALL
+
+systemctl stop latin_library_storage
+systemctl disable latin_library_storage
+systemctl daemon-reload
+rm /etc/systemd/system/latin_library_storage.service

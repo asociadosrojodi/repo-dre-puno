@@ -1,0 +1,74 @@
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+
+name: SonarQube Scan
+
+
+jobs:
+  sonarqube:
+    name: SonarQube Trigger
+    runs-on: ubuntu-latest
+    steps:
+
+
+    # Clonar el repositorio
+    - name: Checkout repository
+      uses: actions/checkout@v4
+      with:
+        fetch-depth: 0  # Clona todo el historial para evitar problemas con SonarScanner
+
+
+    # Cache de Java (actions/setup-java ya usa caché internamente)
+    - name: Set up JDK 17
+      uses: actions/setup-java@v3
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+
+
+    - name: Check Java version
+      run: java -version
+
+
+    # Cache de SonarScanner
+    - name: Cache SonarScanner
+      uses: actions/cache@v3
+      with:
+        path: sonar-scanner-5.0.1.3006-linux
+        key: "${{ runner.os }}-sonarscanner"  # Uso de comillas aquí para evitar errores
+        restore-keys: |
+          ${{ runner.os }}-sonarscanner
+
+
+    # Verificar si la caché ha sido restaurada
+    - name: Check if cache was hit
+      run: echo "Cache hit result ${{ steps.cache.outputs.cache-hit }}"
+
+
+    # Solo instalar SonarScanner si no está en caché
+    - name: Install SonarScanner if not cached
+      if: ${{ steps.cache.outputs.cache-hit }} == 'false'
+      run: |
+        wget https://binaries.sonarsource.com/Distribution/sonar-scanner-cli/sonar-scanner-cli-5.0.1.3006-linux.zip
+        unzip -o sonar-scanner-cli-5.0.1.3006-linux.zip
+
+
+    # Listar archivos en el directorio para verificar instalación
+    - name: List files in SonarScanner directory
+      run: ls -l sonar-scanner-5.0.1.3006-linux
+
+
+    # Ejecutar SonarScanner
+    - name: Run SonarScanner
+      run: |
+        export PATH="$PATH:$(pwd)/sonar-scanner-5.0.1.3006-linux/bin"
+        sonar-scanner \
+          -Dsonar.projectKey=BibliotecaLatinaLector \
+          -Dsonar.sources=. \
+          -Dsonar.host.url=http://66.94.112.143:9000 \
+          -Dsonar.login=sqa_df7944c3d955e4bebcec1822fca9ca37e7a2fb9c

@@ -1,0 +1,5 @@
+cd /var/www/biblioteca/storage-backend
+git pull
+go build -o ./tmp/main.go ./cmd
+systemctl restart latin_library_storage
+systemctl status latin_library_storage

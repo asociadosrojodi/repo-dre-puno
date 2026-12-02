@@ -1,0 +1,6 @@
+Run and watch
+$ air
+
+Install new dependencies listed at "import"s
+$ go mod tidy
+$ go mod download

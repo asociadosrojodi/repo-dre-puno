@@ -1,0 +1,34 @@
+# Dependencias
+node_modules/
+
+# Entornos con credenciales (se suben solo las plantillas .env.example)
+.env
+.env.*
+!.env.example
+
+# Build / salida
+dist/
+build/
+out/
+*.tsbuildinfo
+coverage/
+
+# Go
+*.exe
+*.test
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# SO
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,136 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=fallback');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('../node_modules/bootstrap-icons/font/bootstrap-icons.css');
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+
+/* Additional styles */
+@import 'common/ui/mosaic/css/utility-patterns.css';
+@import 'common/ui/mosaic/css/range-slider.css';
+@import 'common/ui/mosaic/css/toggle-switch.css';
+@import 'common/ui/mosaic/css/flatpickr.css';
+@import 'common/ui/mosaic/css/theme.css';
+
+@import 'tailwindcss/utilities';
+
+.fade-out {
+  --duration: 200ms;
+  opacity: 0;
+  visibility: hidden;
+
+  /* nombre de la propiedad | duración | función | retardo */
+  transition: opacity var(--duration) ease-out 0s,
+    visibility 0s linear var(--duration);
+}
+
+.fade-in {
+  --duration: 200ms;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity var(--duration) ease-in 0s, visibility 0s linear 0s;
+}
+
+/* https://youtu.be/El0OJ6h_2ZI */
+/* https://css-tricks.com/a-responsive-grid-layout-with-no-media-queries/ */
+.auto-grid {
+  --auto-grid-min-size: 10rem;
+  display: grid;
+  /* justify-content: center; */
+  gap: 1rem;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, var(--auto-grid-min-size)), 0fr)
+  );
+  grid-auto-flow: dense;
+}
+
+.single-column {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: 1fr;
+}
+
+/* https://stackoverflow.com/a/52750179/11026079 */
+.flex-grid {
+  --proportion: 33.33%;
+  --min-width: 16rem;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0.25rem;
+}
+
+.flex-grid legend {
+  margin-left: 0.5rem;
+}
+
+.flex-grid .form-child {
+  margin: 0.5rem;
+  flex: 1 1 calc(var(--proportion) - 1rem);
+  min-width: calc(var(--min-width) - 1rem);
+}
+
+.flex-grid.no-border {
+  padding: 0;
+  margin: -0.5rem;
+}
+
+.flex-grid.centered {
+  justify-content: center;
+}
+
+.flex-grid.centered .form-child {
+  flex-grow: unset;
+}
+
+
+/** Custom styles  table */
+
+.ire-table {
+  min-height: calc(100vh - 250px);
+  max-height: calc(100vh - 250px);
+  background: #FFFFFF;
+}
+.ire-table table th {
+  background: #FFFFFF;
+  position: sticky;
+  color: #444050;
+  top: 0;
+  padding: 1rem .5rem;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.ire-table table td {
+  border-top: 1px solid #E5E7EB;
+}
+
+.ire-table table td {
+  padding: 1rem .5rem;
+  font-size: 12px !important;
+  color: #444050;
+  font-weight: 500 !important;
+}
+
+::-webkit-scrollbar {
+  scrollbar-width: auto;
+}
+
+::-webkit-scrollbar {
+  height: 11px;
+  width: 11px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffffff;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #969696;
+  border-radius: 1.5rem;
+  border: 3px solid #ffffff;
+}

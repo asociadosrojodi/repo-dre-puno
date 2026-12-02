@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name = "keywords" content = "Biblioteca Latina">
+    <meta name="robots" content="index, follow">
+    <meta charset="UTF-8; X-Content-Type-Options=nosniff">
+    <meta name="description" content="{{ description }}">
+    <meta property="og:site_name" content="Biblioteca Latina">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ description }}">
+    <meta property="og:image" itemprop="image" content="{{image}}">
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:title" content="{{ title }}">
+    <meta property="twitter:description" content="{{ description }}">
+    <meta property="twitter:image" content="{{image}}">
+
+    <title>{{title}}</title>
+    <style>
+      .container {
+        width: 80%;
+        margin: 0 auto;
+        padding: 40px;
+        display: flex;
+        height: 85vh;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap:20px;
+        box-shadow: 0 0 #0000, 0 0 #0000, 0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;
+      }
+
+      button {
+        background-color: #2A79DE;
+        padding: 10px 20px;
+        border: 1px solid #2A79DE;
+        color: white;
+        font-size: 16px;
+        font-family: Arial, sans-serif;
+        font-weight: bold;
+        border-radius: .2rem;
+        cursor: pointer;
+      }
+      .image {
+        object-fit: cover;
+        height: 70vh;
+        border-radius: .5rem;
+      }
+
+      .item { 
+        flex: 1 1;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="item">
+          <img src="{{image}}" class="image" title="{{title}}" />
+      </div>
+      <div class="item">
+          <h1>{{title}}</h1>
+      
+          {{#if condition}}
+            <p>{{ description }}</p>
+          {{/if}}
+          <p>CONTACTO: {{contact}}</p>
+          <a href="{{url}}" target="_blank">
+            <button>Ir a leer libro</button>
+          </a>
+      </div>
+    </div>
+  </body>
+</html>

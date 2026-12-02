@@ -1,0 +1,65 @@
+.icon-button {
+  @apply flex h-8 w-8 items-center justify-center rounded-full transition-opacity hover:bg-black hover:bg-opacity-10;
+}
+
+.regular-button {
+  @apply rounded-md bg-slate-500 py-1 px-2 text-white transition-all hover:bg-slate-600;
+}
+
+.text-button {
+  @apply rounded-md py-1 px-2 text-slate-600 transition-all hover:bg-slate-200;
+}
+
+.fade-out {
+  --duration: 150ms;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  /* nombre de la propiedad | duración | función | retardo */
+  transition: opacity var(--duration) ease-out 0s,
+    visibility 0s linear var(--duration);
+}
+
+.fade-in {
+  --duration: 150ms;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity var(--duration) ease-in 0s, visibility 0s linear 0s;
+}
+
+.slides {
+  display: flex;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+.slides > div {
+  scroll-snap-align: start;
+  flex-shrink: 0;
+  width: 100%;
+}
+
+input[type='text'].pdf-reader-input,
+input[type='number'].pdf-reader-input,
+textarea.pdf-reader-input {
+  /* all: unset;
+
+  padding: 0 8px; */
+
+  padding: 0;
+  outline: none;
+  /* border: none; */
+  /* background-image: none; */
+  background-color: transparent;
+  -webkit-box-shadow: none;
+  -moz-box-shadow: none;
+  box-shadow: none;
+
+  /* background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.5rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em; */
+
+  @apply rounded-md border-2 border-slate-500 px-2 py-1;
+}

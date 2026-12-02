@@ -1,0 +1,23 @@
+import { AsyncLocalStorage } from 'async_hooks';
+import { Injectable, NestMiddleware } from '@nestjs/common';
+
+@Injectable()
+export class AsyncContextStorage {
+  private readonly asyncLocalStorage = new AsyncLocalStorage<Map<string, any>>();
+
+  run(callback: () => void) {
+    this.asyncLocalStorage.run(new Map(), callback);
+  }
+
+  set(key: string, value: any) {
+    const store = this.asyncLocalStorage.getStore();
+    if (store) {
+      store.set(key, value);
+    }
+  }
+
+  get<T>(key: string): T | undefined {
+    const store = this.asyncLocalStorage.getStore();
+    return store?.get(key);
+  }
+}

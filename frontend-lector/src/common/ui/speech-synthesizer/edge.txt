@@ -1,0 +1,125 @@
+name: Microsoft Elena Online (Natural) - Spanish (Argentina)
+lang: es-AR
+voiceURI: Microsoft Elena Online (Natural) - Spanish (Argentina)
+default: false
+voiceURI: Microsoft Elena Online (Natural) - Spanish (Argentina)
+
+name: Microsoft Tomas Online (Natural) - Spanish (Argentina)
+lang: es-AR
+voiceURI: Microsoft Tomas Online (Natural) - Spanish (Argentina)
+default: false
+voiceURI: Microsoft Tomas Online (Natural) - Spanish (Argentina)
+
+name: Microsoft Marcelo Online (Natural) - Spanish (Bolivia)
+lang: es-BO
+voiceURI: Microsoft Marcelo Online (Natural) - Spanish (Bolivia)
+default: false
+voiceURI: Microsoft Marcelo Online (Natural) - Spanish (Bolivia)
+
+name: Microsoft Sofia Online (Natural) - Spanish (Bolivia)
+lang: es-BO
+voiceURI: Microsoft Sofia Online (Natural) - Spanish (Bolivia)
+default: false
+voiceURI: Microsoft Sofia Online (Natural) - Spanish (Bolivia)
+
+name: Microsoft Catalina Online (Natural) - Spanish (Chile)
+lang: es-CL
+voiceURI: Microsoft Catalina Online (Natural) - Spanish (Chile)
+default: false
+voiceURI: Microsoft Catalina Online (Natural) - Spanish (Chile)
+
+name: Microsoft Lorenzo Online (Natural) - Spanish (Chile)
+lang: es-CL
+voiceURI: Microsoft Lorenzo Online (Natural) - Spanish (Chile)
+default: false
+voiceURI: Microsoft Lorenzo Online (Natural) - Spanish (Chile)
+
+name: Microsoft Gonzalo Online (Natural) - Spanish (Colombia)
+lang: es-CO
+voiceURI: Microsoft Gonzalo Online (Natural) - Spanish (Colombia)
+default: false
+voiceURI: Microsoft Gonzalo Online (Natural) - Spanish (Colombia)
+
+name: Microsoft Salome Online (Natural) - Spanish (Colombia)
+lang: es-CO
+voiceURI: Microsoft Salome Online (Natural) - Spanish (Colombia)
+default: false
+voiceURI: Microsoft Salome Online (Natural) - Spanish (Colombia)
+
+name: Microsoft Juan Online (Natural) - Spanish (Costa Rica)
+lang: es-CR
+voiceURI: Microsoft Juan Online (Natural) - Spanish (Costa Rica)
+default: false
+voiceURI: Microsoft Juan Online (Natural) - Spanish (Costa Rica)
+
+name: Microsoft Maria Online (Natural) - Spanish (Costa Rica)
+lang: es-CR
+voiceURI: Microsoft Maria Online (Natural) - Spanish (Costa Rica)
+default: false
+voiceURI: Microsoft Maria Online (Natural) - Spanish (Costa Rica)
+
+name: Microsoft Belkys Online (Natural) - Spanish (Cuba)
+lang: es-CU
+voiceURI: Microsoft Belkys Online (Natural) - Spanish (Cuba)
+default: false
+voiceURI: Microsoft Belkys Online (Natural) - Spanish (Cuba)
+
+name: Microsoft Manuel Online (Natural) - Spanish (Cuba)
+lang: es-CU
+voiceURI: Microsoft Manuel Online (Natural) - Spanish (Cuba)
+default: false
+voiceURI: Microsoft Manuel Online (Natural) - Spanish (Cuba)
+
+name: Microsoft Emilio Online (Natural) - Spanish (Dominican Republic)
+lang: es-DO
+voiceURI: Microsoft Emilio Online (Natural) - Spanish (Dominican Republic)
+default: false
+voiceURI: Microsoft Emilio Online (Natural) - Spanish (Dominican Republic)
+
+name: Microsoft Ramona Online (Natural) - Spanish (Dominican Republic)
+lang: es-DO
+voiceURI: Microsoft Ramona Online (Natural) - Spanish (Dominican Republic)
+default: false
+voiceURI: Microsoft Ramona Online (Natural) - Spanish (Dominican Republic)
+
+name: Microsoft Andrea Online (Natural) - Spanish (Ecuador)
+lang: es-EC
+voiceURI: Microsoft Andrea Online (Natural) - Spanish (Ecuador)
+default: false
+voiceURI: Microsoft Andrea Online (Natural) - Spanish (Ecuador)
+
+name: Microsoft Luis Online (Natural) - Spanish (Ecuador)
+lang: es-EC
+voiceURI: Microsoft Luis Online (Natural) - Spanish (Ecuador)
+default: false
+voiceURI: Microsoft Luis Online (Natural) - Spanish (Ecuador)
+
+name: Microsoft Lorena Online (Natural) - Spanish (El Salvador)
+lang: es-SV
+voiceURI: Microsoft Lorena Online (Natural) - Spanish (El Salvador)
+default: false
+voiceURI: Microsoft Lorena Online (Natural) - Spanish (El Salvador)
+
+name: Microsoft Rodrigo Online (Natural) - Spanish (El Salvador)
+lang: es-SV
+voiceURI: Microsoft Rodrigo Online (Natural) - Spanish (El Salvador)
+default: false
+voiceURI: Microsoft Rodrigo Online (Natural) - Spanish (El Salvador)
+
+name: Microsoft Javier Online (Natural) - Spanish (Equatorial Guinea)
+lang: es-GQ
+voiceURI: Microsoft Javier Online (Natural) - Spanish (Equatorial Guinea)
+default: false
+voiceURI: Microsoft Javier Online (Natural) - Spanish (Equatorial Guinea)
+
+name: Microsoft Teresa Online (Natural) - Spanish (Equatorial Guinea)
+lang: es-GQ
+voiceURI: Microsoft Teresa Online (Natural) - Spanish (Equatorial Guinea)
+default: false
+voiceURI: Microsoft Teresa Online (Natural) - Spanish (Equatorial Guinea)
+
+name: Microsoft Andres Online (Natural) - Spanish (Guatemala)
+lang: es-GT
+voiceURI: Microsoft Andres Online (Natural) - Spanish (Guatemala)
+default: false
+voiceURI: Microsoft Andres Online (
